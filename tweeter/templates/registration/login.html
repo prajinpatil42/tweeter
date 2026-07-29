@@ -1,0 +1,16 @@
+{% extends "layout.html" %}
+
+
+{% block content %}
+<h2 class='mt-4'>Login Form</h2>
+
+<form method='POST'>
+{% csrf_token%}
+{{form.as_p}}
+
+<button class="btn btn-primary">Login</button>
+
+</form>
+<p>Don't have an account ? <a href="{% url 'register'%}">Register here</a> </p>
+{% endblock  %}
+    
